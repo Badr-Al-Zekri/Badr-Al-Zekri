@@ -82,6 +82,22 @@ repository availability only; deployment and completion status are not claimed w
   </a>
 </p>
 
+### Featured Engineering System
+
+#### [Axiom Engineering OS](https://github.com/Badr-Al-Zekri/axiom-engineering-os)
+> **An AI-Assisted Software & Product Engineering Operating System** — *Tool-Agnostic Core + Verified OpenCode V2.5.1 Adapter*
+
+- **3-Zone Hybrid Architecture:** Workflow-driven operational core, continuous cross-cutting planes (Governance, Quality, Learning), and a hexagonal tool-adapter boundary.
+- **Dual Environment Profiles:** Strict `Work-Restricted` guardrails (SQL script-only DB handoff, PowerShell permission allowlists, local Git isolation) alongside `Personal-Unrestricted` full product lifecycle (`Track 3`).
+- **Active Engineering Apprenticeship:** Embedded 3-stage contextual learning (`Compact / Standard / Deep`), `Verified / Inferred / Unknown` epistemic discipline, 7 evidence-based Quality Gates (`G1–G7`), and 3 isolated read-only subagents.
+```
+
+## Recommended GitHub Repository Metadata
+- **Repository Name:** `axiom-engineering-os`
+- **Short Description (About):** `A tool-agnostic AI-assisted software & product engineering operating system with risk-based governance, 7 quality gates, 3-stage active learning, and verified OpenCode V2.5.1 adapters.`
+- **Topics:** `ai-engineering`, `software-engineering`, `opencode`, `agentic-workflows`, `engineering-governance`, `developer-productivity`, `operating-system`, `dotnet`
+
+
 ## Current direction
 
 - Deepening backend development with C# and .NET.
